@@ -1,0 +1,6 @@
+{
+  "name": "इंटरनेशनल हुमन वेलफेयर चैरिटेबल ट्रस्ट",
+  "description": "शिक्षा, स्वास्थ्य, अन्न सेवा और महिला स्वावलंबन के लिए समर्पित इंटरनेशनल हुमन वेलफेयर चैरिटेबल ट्रस्ट की आधिकारिक वेबसाइट।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
